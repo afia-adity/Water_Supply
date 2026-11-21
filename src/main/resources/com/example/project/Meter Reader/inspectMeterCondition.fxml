@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="680.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.InspectMeterCondition">
+   <children>
+      <Label alignment="CENTER" layoutX="35.0" layoutY="66.0" prefHeight="20.0" prefWidth="105.0" text="Meter Number:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="28.0" layoutY="38.0" prefHeight="20.0" prefWidth="105.0" text="Cutomer Id:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="343.0" layoutY="38.0" prefHeight="20.0" prefWidth="105.0" text="Inspection Date :">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="317.0" layoutY="66.0" prefHeight="20.0" prefWidth="105.0" text="Remarks:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TableView fx:id="inspectMeterConditionTV" layoutX="35.0" layoutY="171.0" prefHeight="200.0" prefWidth="616.0">
+        <columns>
+          <TableColumn fx:id="customerIDTC" prefWidth="125.0" text="Customer Id" />
+          <TableColumn fx:id="meterNumberTC" prefWidth="156.5" text="Meter Number" />
+            <TableColumn fx:id="inspectionDateTC" prefWidth="174.5" text="Inspection Date" />
+            <TableColumn fx:id="remarksTC" prefWidth="159.0" text="Remarks" />
+        </columns>
+      </TableView>
+      <Button layoutX="228.0" layoutY="111.0" mnemonicParsing="false" onAction="#showMeterConditionOA" prefHeight="36.0" prefWidth="194.0" text="Show  Meter Condition" />
+      <TextField fx:id="customerIdTF" layoutX="138.0" layoutY="36.0" />
+      <TextField fx:id="remarksTF" layoutX="450.0" layoutY="64.0" />
+      <TextField fx:id="meterNumberTF" layoutX="138.0" layoutY="64.0" />
+      <DatePicker fx:id="inspectionDateDP" layoutX="450.0" layoutY="36.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="451.0" prefWidth="739.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.RegisterANewMeter">
+   <children>
+      <TextField fx:id="customerIdTF" layoutX="139.0" layoutY="33.0" />
+      <TextField fx:id="meterNumberTF" layoutX="139.0" layoutY="74.0" />
+      <Label alignment="CENTER" layoutX="30.0" layoutY="33.0" prefHeight="25.0" prefWidth="101.0" text="Customer Id:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="22.0" layoutY="74.0" prefHeight="25.0" prefWidth="133.0" text="Meter Number:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="411.0" layoutY="65.0" prefHeight="43.0" prefWidth="117.0" text="Meter Type:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="meterTypeCB" layoutX="528.0" layoutY="74.0" prefWidth="150.0" />
+      <Label alignment="CENTER" layoutX="411.0" layoutY="33.0" prefHeight="25.0" prefWidth="117.0" text="Installation Date: ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="installationDateDP" layoutX="528.0" layoutY="33.0" />
+      <Button layoutX="261.0" layoutY="121.0" mnemonicParsing="false" onAction="#registerANewMeterOA" prefHeight="43.0" prefWidth="188.0" text="Register A New Meter">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <TableView fx:id="showNewMeterTV" layoutX="89.0" layoutY="181.0" prefHeight="225.0" prefWidth="540.0">
+        <columns>
+          <TableColumn fx:id="customerIdTC" prefWidth="134.5" text="Customer Id" />
+          <TableColumn fx:id="meterNumberTC" prefWidth="134.0" text="Meter Number" />
+            <TableColumn fx:id="installationDateTC" prefWidth="134.0" text="Installation Date" />
+            <TableColumn fx:id="meterTypeTC" prefWidth="136.5" text="Meter Type" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

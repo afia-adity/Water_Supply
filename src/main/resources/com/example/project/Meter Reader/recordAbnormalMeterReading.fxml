@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="488.0" prefWidth="630.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.RecordAbnormalMeterReading">
+   <children>
+      <Label layoutX="25.0" layoutY="24.0" prefHeight="28.0" prefWidth="84.0" text="Customer ID:" />
+      <TextField fx:id="customerIdTF" layoutX="99.0" layoutY="26.0" />
+      <Label layoutX="357.0" layoutY="27.0" prefHeight="28.0" prefWidth="95.0" text="Meter Number: " />
+      <TextField fx:id="meterNumberTF" layoutX="460.0" layoutY="28.0" />
+      <Label layoutX="25.0" layoutY="65.0" prefHeight="28.0" prefWidth="106.0" text="Recorded Reading:" />
+      <TextField fx:id="recordedReadingTF" layoutX="131.0" layoutY="67.0" />
+      <Label layoutX="352.0" layoutY="68.0" prefHeight="28.0" prefWidth="106.0" text="Abnormality Type: " />
+      <ComboBox fx:id="abnormalityTypeCB" layoutX="460.0" layoutY="69.0" prefWidth="150.0" />
+      <Label layoutX="25.0" layoutY="109.0" prefHeight="28.0" prefWidth="84.0" text="Reading Date:" />
+      <DatePicker fx:id="readingDateDP" layoutX="102.0" layoutY="111.0" />
+      <Button layoutX="232.0" layoutY="169.0" mnemonicParsing="false" onAction="#reportAbnormalityOA" prefHeight="43.0" prefWidth="150.0" text="Report Abnormality" />
+      <TableView fx:id="recordAbnormalMeterReadingTV" layoutX="23.0" layoutY="244.0" prefHeight="200.0" prefWidth="592.0">
+        <columns>
+          <TableColumn fx:id="customerIdTC" prefWidth="93.0" text="Customer ID" />
+          <TableColumn fx:id="meterNumberTC" prefWidth="107.5" text="Meter Number" />
+            <TableColumn fx:id="recordedReadingTC" prefWidth="136.0" text="Recorded Reading" />
+            <TableColumn fx:id="abnormalityTypeTC" prefWidth="127.0" text="Abnormality Type" />
+            <TableColumn fx:id="readingDateTC" prefWidth="127.5" text="Reading Date" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

@@ -9,7 +9,7 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="488.0" prefWidth="630.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.RecordAbnormalMeterReading">
+<AnchorPane prefHeight="488.0" prefWidth="630.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.meterReader.RecordAbnormalMeterReadingViewController">
    <children>
       <Label layoutX="25.0" layoutY="24.0" prefHeight="28.0" prefWidth="84.0" text="Customer ID:" />
       <TextField fx:id="customerIdTF" layoutX="99.0" layoutY="26.0" />

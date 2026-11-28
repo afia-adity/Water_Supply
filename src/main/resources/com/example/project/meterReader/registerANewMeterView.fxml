@@ -10,7 +10,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="451.0" prefWidth="739.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.RegisterANewMeter">
+<AnchorPane prefHeight="451.0" prefWidth="739.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.meterReader.RegisterANewMeterViewController">
    <children>
       <TextField fx:id="customerIdTF" layoutX="139.0" layoutY="33.0" />
       <TextField fx:id="meterNumberTF" layoutX="139.0" layoutY="74.0" />

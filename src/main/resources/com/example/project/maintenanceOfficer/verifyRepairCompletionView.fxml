@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="736.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maintenanceofficer.VerifyRepairCompletionViewController">
+   <children>
+      <Label layoutX="25.0" layoutY="21.0" text="Problem ID:" />
+      <Label layoutX="25.0" layoutY="51.0" text="Pipeline ID:" />
+      <Label layoutX="25.0" layoutY="80.0" text="Verification Date:" />
+      <TextField fx:id="problemIDTF" layoutX="95.0" layoutY="17.0" />
+      <TextField fx:id="pipelineIdTF" layoutX="95.0" layoutY="47.0" />
+      <DatePicker fx:id="validationDateDP" layoutX="121.0" layoutY="76.0" />
+      <Label layoutX="378.0" layoutY="21.0" text="Repair Verification Result:" />
+      <Label layoutX="378.0" layoutY="51.0" text="Verification Remarks:" />
+      <ComboBox fx:id="repairVerificationResultCB" layoutX="530.0" layoutY="17.0" prefWidth="150.0" />
+      <TextField fx:id="verificationRemarksTF" layoutX="496.0" layoutY="47.0" prefHeight="59.0" prefWidth="227.0" />
+      <Button layoutX="245.0" layoutY="110.0" mnemonicParsing="false" onAction="#verifyCompletionButtonOA" prefHeight="43.0" prefWidth="212.0" text="Verify Completion" />
+      <TableView fx:id="veerifyRepairCompletionTV" layoutX="21.0" layoutY="163.0" prefHeight="226.0" prefWidth="699.0">
+        <columns>
+          <TableColumn fx:id="problemIdTC" prefWidth="84.0" text="Problem ID" />
+          <TableColumn fx:id="pipelineIdTC" prefWidth="82.0" text="Pipeline ID" />
+            <TableColumn fx:id="verificationDateTC" prefWidth="114.5" text="Verification Date" />
+            <TableColumn fx:id="repairVerificationResultTC" prefWidth="162.0" text="Repair Verification Result" />
+            <TableColumn fx:id="verificationRemarksTC" minWidth="0.0" prefWidth="255.5" text="Verification Remarks" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

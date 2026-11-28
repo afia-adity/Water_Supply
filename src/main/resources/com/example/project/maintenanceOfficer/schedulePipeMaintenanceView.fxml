@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="736.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maintenanceofficer.SchedulePipeMaintenanceViewController">
+    <children>
+        <Label layoutX="27.0" layoutY="30.0" text="Problem ID:" />
+        <Label layoutX="28.0" layoutY="59.0" text="Pipeline ID:" />
+        <Label layoutX="28.0" layoutY="87.0" text="Maintenance Location:" />
+        <Label layoutX="430.0" layoutY="30.0" text="Maintenance Type:" />
+        <Label layoutX="430.0" layoutY="59.0" text="Scheduled Date:" />
+        <Label layoutX="430.0" layoutY="87.0" text="Priority:" />
+        <Button layoutX="308.0" layoutY="128.0" mnemonicParsing="false" onAction="#scheduleMaintenanceOA" prefHeight="43.0" prefWidth="136.0" text="Schedule Maintenance" />
+        <TextField fx:id="problemIdTF" layoutX="106.0" layoutY="26.0" />
+        <TextField fx:id="pipelineIdTF" layoutX="106.0" layoutY="55.0" />
+        <TextField fx:id="maintenanceLocationTF" layoutX="148.0" layoutY="83.0" />
+        <ComboBox fx:id="maintenanceTypeCB" layoutX="542.0" layoutY="26.0" prefWidth="150.0" />
+        <ComboBox fx:id="priorityCB" layoutX="542.0" layoutY="83.0" prefWidth="150.0" />
+        <DatePicker fx:id="cheduledDateDP" layoutX="542.0" layoutY="55.0" />
+        <TableView fx:id="scheduleMaintenanceTV" layoutX="12.0" layoutY="186.0" prefHeight="200.0" prefWidth="715.0">
+            <columns>
+                <TableColumn fx:id="problemIdTC" prefWidth="101.5" text="Problem Id" />
+                <TableColumn fx:id="pipelineIdTC" prefWidth="95.0" text="Pipeline Id" />
+                <TableColumn fx:id="maintenanceLocationTC" prefWidth="131.5" text="Maintenance Location" />
+                <TableColumn fx:id="maintenanceTypeTC" prefWidth="144.0" text="Maintenance Type" />
+                <TableColumn fx:id="scheduledDateTC" minWidth="9.5" prefWidth="106.0" text="Scheduled Date" />
+                <TableColumn fx:id="priorityTC" minWidth="9.5" prefWidth="136.0" text="Priority" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="559.0" prefWidth="883.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maintenanceofficer.RecordPipelineInspectionFindingsViewController">
+   <children>
+      <Label layoutX="33.0" layoutY="26.0" text="Pipeline ID:" />
+      <Label layoutX="33.0" layoutY="57.0" text="Inspection Location:" />
+      <Label layoutX="33.0" layoutY="93.0" text="Inspection Date:" />
+      <Label layoutX="370.0" layoutY="26.0" text="Infrastructure Condition:" />
+      <Label layoutX="370.0" layoutY="57.0" text="Inspection Result:" />
+      <Label layoutX="370.0" layoutY="93.0" text="Inspection Remarks:" />
+      <Button layoutX="65.0" layoutY="147.0" mnemonicParsing="false" onAction="#submitInspectionButtonOA" prefHeight="48.0" prefWidth="149.0" text="Submit Inspection" />
+      <TextField fx:id="pipelineIdTF" layoutX="119.0" layoutY="22.0" />
+      <TextField fx:id="inspectionLocationTF" layoutX="150.0" layoutY="53.0" />
+      <DatePicker fx:id="inspectionDateDP" layoutX="125.0" layoutY="89.0" />
+      <TextField fx:id="inspectionRemarksTF" layoutX="478.0" layoutY="89.0" prefHeight="92.0" prefWidth="295.0" />
+      <ComboBox fx:id="infrastuctureConditionCB" layoutX="510.0" layoutY="22.0" prefHeight="25.0" prefWidth="196.0" />
+      <ComboBox fx:id="inspectionResultCB" layoutX="476.0" layoutY="53.0" prefHeight="25.0" prefWidth="196.0" />
+      <TableView fx:id="recordPipelineInspectionFindingsTV" layoutX="7.0" layoutY="258.0" prefHeight="278.0" prefWidth="775.0">
+        <columns>
+          <TableColumn fx:id="pipelineIDTC" prefWidth="80.5" text="Pipeline ID" />
+          <TableColumn fx:id="inspectionLocationTC" prefWidth="120.0" text="Inspection Location" />
+            <TableColumn fx:id="inspectionDateTC" prefWidth="103.5" text="Inspection Date" />
+            <TableColumn fx:id="infrastructureConditionTC" prefWidth="149.0" text="Infrastructure Condition" />
+            <TableColumn fx:id="inspectionResultTC" prefWidth="114.5" text="Inspection Result" />
+            <TableColumn fx:id="inspectionRemarksTC" prefWidth="206.5" text="Inspection Remarks" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

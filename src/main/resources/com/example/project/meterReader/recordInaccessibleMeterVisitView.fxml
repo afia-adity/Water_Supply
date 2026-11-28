@@ -10,7 +10,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="379.0" prefWidth="652.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.RecordInaccessibleMeterVisit">
+<AnchorPane prefHeight="379.0" prefWidth="652.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.meterReader.RecordInaccessibleMeterVisitViewController">
    <children>
       <Label alignment="CENTER" layoutX="24.0" layoutY="27.0" prefHeight="29.0" prefWidth="122.0" text="Customer Id:">
          <font>

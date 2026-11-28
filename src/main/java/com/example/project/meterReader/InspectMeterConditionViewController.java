@@ -1,5 +1,8 @@
 package com.example.project.meterReader;
 
+import javafx.event.ActionEvent;
+import javafx.scene.control.*;
+
 public class InspectMeterConditionViewController
 {
     @javafx.fxml.FXML

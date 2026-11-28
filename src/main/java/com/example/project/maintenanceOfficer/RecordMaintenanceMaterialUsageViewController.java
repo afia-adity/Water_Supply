@@ -1,5 +1,8 @@
 package com.example.project.maintenanceOfficer;
 
+import javafx.event.ActionEvent;
+import javafx.scene.control.*;
+
 public class RecordMaintenanceMaterialUsageViewController
 {
     @javafx.fxml.FXML

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="590.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.ViewUpdateBillInformationController">
+   <children>
+      <Text layoutX="210.0" layoutY="38.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Bill Information">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Text>
+      <TextField fx:id="billIDTextField" layoutX="140.0" layoutY="72.0" prefHeight="26.0" prefWidth="132.0" />
+      <Button layoutX="284.0" layoutY="72.0" mnemonicParsing="false" onAction="#SearchOnAction" text="Search" />
+      <Text layoutX="46.0" layoutY="145.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Bill Details">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <TextField fx:id="customerIDTextField" layoutX="196.0" layoutY="171.0" />
+      <TextField fx:id="billingMonthTextField" layoutX="196.0" layoutY="211.0" />
+      <TextField fx:id="billAmountTextField" layoutX="196.0" layoutY="247.0" />
+      <TextArea fx:id="updateInformationTextArea" layoutX="188.0" layoutY="394.0" prefHeight="83.0" prefWidth="272.0" />
+      <Button layoutX="124.0" layoutY="514.0" mnemonicParsing="false" onAction="#saveupdateOnAction" text="Save Update" />
+      <Button layoutX="232.0" layoutY="514.0" mnemonicParsing="false" onAction="#clearOnAction" text="Clear" />
+      <Text layoutX="62.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Bill ID" />
+      <Text layoutX="74.0" layoutY="176.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="1.0" />
+      <Text layoutX="98.0" layoutY="228.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Billing Month" />
+      <Text layoutX="94.0" layoutY="264.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Bill Amount" />
+      <Text layoutX="92.0" layoutY="308.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Due Date" />
+      <Text layoutX="51.0" layoutY="418.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Updated information" />
+      <Text layoutX="101.0" layoutY="188.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer ID" />
+      <DatePicker fx:id="dueDateDatePicker" layoutX="196.0" layoutY="291.0" />
+      <ComboBox fx:id="paymentStatusComboBox" layoutX="195.0" layoutY="339.0" prefWidth="150.0" />
+      <Text layoutX="93.0" layoutY="356.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Status" />
+   </children>
+</AnchorPane>

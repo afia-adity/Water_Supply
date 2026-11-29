@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="552.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.AssingComplaintTechnicianController">
+   <children>
+      <Text layoutX="184.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Assing Complaint Technician">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <TextField fx:id="searchTextField" layoutX="35.0" layoutY="67.0" text="Search...." />
+      <Button layoutX="217.0" layoutY="67.0" mnemonicParsing="false" onAction="#searchOnAction" text="Search" />
+      <Button layoutX="292.0" layoutY="67.0" mnemonicParsing="false" onAction="#ClearOnAction" text="Clear" />
+      <TableView layoutX="35.0" layoutY="111.0" prefHeight="200.0" prefWidth="434.0">
+        <columns>
+          <TableColumn fx:id="IDTableColumn" prefWidth="75.0" text="ID" />
+            <TableColumn fx:id="vcustomerTableColumn" prefWidth="129.60003662109375" text="Customer" />
+            <TableColumn fx:id="complaintTableColumn" prefWidth="118.39996337890625" text="Complaint" />
+            <TableColumn fx:id="DateTableColumn" prefWidth="112.0" text="Date" />
+        </columns>
+      </TableView>
+      <ComboBox fx:id="selectComplaintComboBox" layoutX="217.0" layoutY="336.0" prefWidth="150.0" />
+      <ComboBox fx:id="selectTechnicianComboBox" layoutX="217.0" layoutY="380.0" prefWidth="150.0" />
+      <Button layoutX="226.0" layoutY="418.0" mnemonicParsing="false" onAction="#assignTechnicianOnAction" prefHeight="26.0" prefWidth="150.0" text="Assign Technician" />
+      <Label fx:id="AssignmentLevel" layoutX="48.0" layoutY="476.0" prefHeight="18.0" prefWidth="481.0" text="Assignment Infor:" />
+      <Text layoutX="101.0" layoutY="353.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Complaint" />
+      <Text layoutX="100.0" layoutY="397.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Technician" />
+   </children>
+</AnchorPane>

@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.LogInPage">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.LogInPageViewController">
    <children>
       <Label layoutX="84.0" layoutY="95.0" prefHeight="17.0" prefWidth="46.0" text="ID:" />
       <Label layoutX="84.0" layoutY="135.0" text="Password:" />

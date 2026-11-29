@@ -6,7 +6,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.MaintenanceOfficerDashboardView">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.MaintenanceOfficerDashboardViewController">
    <children>
       <Button layoutX="25.0" layoutY="73.0" mnemonicParsing="false" onAction="#assignMaintenanceWorkerOA" prefHeight="25.0" prefWidth="175.0" text="Assign Maintenance Worker" />
       <Button layoutX="25.0" layoutY="114.0" mnemonicParsing="false" onAction="#generateMaintenanceWorkReportOA" prefHeight="25.0" prefWidth="210.0" text="Generate Maintenance Work Report" />

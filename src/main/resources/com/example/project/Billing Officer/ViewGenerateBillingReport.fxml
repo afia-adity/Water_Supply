@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TreeTableColumn?>
+<?import javafx.scene.control.TreeTableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane fx:id="totalPaymentsLabel" prefHeight="554.0" prefWidth="690.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.ViewGenerateBillingReportController">
+   <children>
+      <Label layoutX="187.0" layoutY="23.0" text="Generate Billing Report">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="startingDatePicker" layoutX="180.0" layoutY="77.0" />
+      <DatePicker fx:id="endingDatePicker" layoutX="180.0" layoutY="119.0" />
+      <Text layoutX="64.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <Text layoutX="64.0" layoutY="137.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Ending Date" />
+      <Text layoutX="61.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Starting Date" />
+      <Button layoutX="390.0" layoutY="77.0" mnemonicParsing="false" onAction="#generateReportOnAction" prefHeight="26.0" prefWidth="156.0" text="Generate Report" />
+      <Label fx:id="totalBillsLabel" layoutX="61.0" layoutY="468.0" prefHeight="18.0" prefWidth="175.0" text="Total Bills" />
+      <Label layoutX="341.0" layoutY="468.0" prefHeight="18.0" prefWidth="223.0" text="Total Payments" />
+      <TreeTableView layoutX="31.0" layoutY="240.0" prefHeight="200.0" prefWidth="608.0">
+        <columns>
+          <TreeTableColumn fx:id="billIDTableColumn" prefWidth="103.99994277954102" text="Bill ID" />
+            <TreeTableColumn fx:id="CustomerIDTableColumn" prefWidth="188.0000457763672" text="Customer ID" />
+            <TreeTableColumn fx:id="billAmountTableColumn" prefWidth="145.60003662109375" text="Bill Amount" />
+            <TreeTableColumn fx:id="paymentAmountTableColumn" prefWidth="168.0" text="Payment Amount" />
+        </columns>
+      </TreeTableView>
+   </children>
+</AnchorPane>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="598.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.ViewComplaintDetailsController">
+   <children>
+      <Text layoutX="37.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Complaint">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <TableView layoutX="37.0" layoutY="63.0" prefHeight="74.0" prefWidth="518.0">
+        <columns>
+          <TableColumn fx:id="complaintIDTableColumn" prefWidth="145.5999755859375" text="Complaint ID" />
+          <TableColumn fx:id="customerIDTableColumn" prefWidth="112.800048828125" text="Customer ID" />
+            <TableColumn fx:id="subjectTableColumn" prefWidth="125.5999755859375" text="Subject" />
+            <TableColumn fx:id="statusTableColumn" prefWidth="134.4000244140625" text="Status" />
+        </columns>
+      </TableView>
+      <Button layoutX="37.0" layoutY="149.0" mnemonicParsing="false" onAction="#viewDetailsOnAction" prefHeight="26.0" prefWidth="91.0" text="View Details" />
+      <TextArea fx:id="completecomplaintdetailsTextArea" layoutX="49.0" layoutY="247.0" prefHeight="312.0" prefWidth="494.0" />
+      <TextArea fx:id="descriptionTextArea" layoutX="226.0" layoutY="417.0" prefHeight="114.0" prefWidth="200.0" />
+      <Text layoutX="49.0" layoutY="231.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Complete Complaint Details" />
+      <TextField fx:id="customerNameTextField" layoutX="226.0" layoutY="264.0" />
+      <TextField fx:id="complaintIDTextField" layoutX="226.0" layoutY="299.0" />
+      <TextField fx:id="subjectTextField" layoutX="226.0" layoutY="377.0" />
+      <Text layoutX="118.0" layoutY="281.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Name" />
+      <Text layoutX="134.0" layoutY="316.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Complaint ID" />
+      <Text layoutX="118.0" layoutY="351.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Complaint  Date" />
+      <Text layoutX="161.0" layoutY="394.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Subject" />
+      <Text layoutX="131.0" layoutY="430.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description" />
+      <DatePicker fx:id="complaintDatePicker" layoutX="226.0" layoutY="334.0" />
+   </children>
+</AnchorPane>

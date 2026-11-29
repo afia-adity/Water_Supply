@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.DeleteComplaintRecordController">
+   <children>
+      <Text layoutX="193.0" layoutY="32.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Delete Complaint Record">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <TableView layoutX="38.0" layoutY="79.0" prefHeight="121.0" prefWidth="523.0">
+        <columns>
+          <TableColumn fx:id="complaintIDTableColumn" prefWidth="123.20001220703125" text="Complaint ID" />
+          <TableColumn fx:id="customerTableColumn" prefWidth="137.60003662109375" text="Customer" />
+            <TableColumn fx:id="complaintDateTableColumn" minWidth="0.0" prefWidth="109.5999755859375" text="Complaint Date" />
+            <TableColumn fx:id="complaintTableColumn" prefWidth="152.79998779296875" text="Complaint" />
+        </columns>
+      </TableView>
+      <Button layoutX="209.0" layoutY="274.0" mnemonicParsing="false" onAction="#deleteOnAction" text="Delete" />
+      <ComboBox fx:id="selectcpmplaintIDComboBox" layoutX="203.0" layoutY="225.0" prefWidth="150.0" />
+      <Text layoutX="77.0" layoutY="242.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select  Complaint ID" />
+   </children>
+</AnchorPane>

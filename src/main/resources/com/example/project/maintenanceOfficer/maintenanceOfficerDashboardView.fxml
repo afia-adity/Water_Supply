@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.MaintenanceOfficerDashboardViewController">
+   <children>
+      <Button layoutX="25.0" layoutY="73.0" mnemonicParsing="false" onAction="#assignMaintenanceWorkerOA" prefHeight="25.0" prefWidth="175.0" text="Assign Maintenance Worker" />
+      <Button layoutX="25.0" layoutY="114.0" mnemonicParsing="false" onAction="#generateMaintenanceWorkReportOA" prefHeight="25.0" prefWidth="210.0" text="Generate Maintenance Work Report" />
+      <Button layoutX="25.0" layoutY="156.0" mnemonicParsing="false" onAction="#recordMaintenanceMaterialUsageOA" prefHeight="25.0" prefWidth="210.0" text="Record Maintenance Material Usage" />
+      <Button layoutX="25.0" layoutY="200.0" mnemonicParsing="false" onAction="#recordPipelineInspectionFindingOA" prefHeight="25.0" prefWidth="210.0" text="Record Pipeline Inspection Finding" />
+      <Button layoutX="360.0" layoutY="73.0" mnemonicParsing="false" onAction="#registerNewMaintenanceProblemOA" prefHeight="25.0" prefWidth="210.0" text="Register New Maintenance Problem" />
+      <Button layoutX="360.0" layoutY="114.0" mnemonicParsing="false" onAction="#schedulePipeMaintenanceOA" prefHeight="25.0" prefWidth="210.0" text="Schedule Pipe Maintenance" />
+      <Button layoutX="360.0" layoutY="156.0" mnemonicParsing="false" onAction="#updateMaintenanceProgressOA" prefHeight="25.0" prefWidth="210.0" text="Update Maintenance Progress" />
+      <Button layoutX="360.0" layoutY="200.0" mnemonicParsing="false" onAction="#verifyRepairCompletionOA" prefHeight="25.0" prefWidth="210.0" text="Verify Repair Completion" />
+      <Label alignment="TOP_CENTER" layoutX="207.0" layoutY="30.0" prefHeight="25.0" prefWidth="196.0" text="Maintenance Officer">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

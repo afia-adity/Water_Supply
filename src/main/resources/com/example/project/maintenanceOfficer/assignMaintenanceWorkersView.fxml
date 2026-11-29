@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="634.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maintenanceofficer.AssignMaintenanceWorkersViewCntroller">
+   <children>
+      <Label layoutX="32.0" layoutY="33.0" text="Problem ID:" />
+      <Label layoutX="35.0" layoutY="68.0" text="Worker ID:" />
+      <Label layoutX="35.0" layoutY="103.0" text="Worker Name:" />
+      <Label layoutX="324.0" layoutY="33.0" text="Work Role:" />
+      <Label layoutX="324.0" layoutY="68.0" text="Assignment Date:" />
+      <TextField fx:id="problemIdTF" layoutX="103.0" layoutY="29.0" />
+      <TextField fx:id="workerIdTF" layoutX="103.0" layoutY="64.0" />
+      <ComboBox fx:id="workerNameCB" layoutX="118.0" layoutY="99.0" prefWidth="150.0" />
+      <ComboBox fx:id="workRoleCB" layoutX="429.0" layoutY="29.0" prefWidth="150.0" />
+      <DatePicker fx:id="assignmentDateDP" layoutX="429.0" layoutY="64.0" />
+      <Button layoutX="327.0" layoutY="99.0" mnemonicParsing="false" onAction="#assignworkersButtonOA" prefHeight="25.0" prefWidth="250.0" text="Assign Workers" />
+      <TableView fx:id="assignWorkersTV" layoutX="14.0" layoutY="137.0" prefHeight="250.0" prefWidth="606.0">
+        <columns>
+          <TableColumn fx:id="problemIdTC" prefWidth="103.0" text="Problem Id" />
+            <TableColumn fx:id="workerIdTC" prefWidth="105.0" text="Worker ID" />
+            <TableColumn fx:id="workerNameTC" prefWidth="169.0" text="Worker Name" />
+            <TableColumn fx:id="workRoleTC" prefWidth="116.0" text="Work Role" />
+            <TableColumn fx:id="assignmentDateTC" prefWidth="112.0" text="Assignment Date" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

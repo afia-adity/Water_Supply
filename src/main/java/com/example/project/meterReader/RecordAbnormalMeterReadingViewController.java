@@ -8,13 +8,13 @@ import javafx.scene.control.cell.PropertyValueFactory;
 public class RecordAbnormalMeterReadingViewController
 {
     @javafx.fxml.FXML
-    private TableView<String>recordAbnormalMeterReadingTV;
+    private TableView<abnormalReading>recordAbnormalMeterReadingTV;
     @javafx.fxml.FXML
     private TextField recordedReadingTF;
     @javafx.fxml.FXML
     private DatePicker readingDateDP;
     @javafx.fxml.FXML
-    private TableColumn<abnormalReading, String>recordedReadingTC;
+    private TableColumn<abnormalReading,Integer>recordedReadingTC;
     @javafx.fxml.FXML
     private TextField meterNumberTF;
     @javafx.fxml.FXML
